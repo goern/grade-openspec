@@ -5,3 +5,6 @@ __pycache__/
 # Dropped by `npx skills` when installing into a working tree
 skills-lock.json
 .agents/
+
+.envrc
+.env
