@@ -1,0 +1,20 @@
+# CI for Codeberg (Forgejo Actions). GitHub-Actions-compatible syntax, so this
+# also runs unchanged if the repo is mirrored to GitHub with Actions enabled.
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: docker
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate skill
+        run: ./scripts/validate-skill.sh
