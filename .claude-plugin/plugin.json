@@ -14,5 +14,5 @@
         "validation",
         "agent-quality"
     ],
-    "skills": "./"
+    "skills": ".claude/skills/grade-spec"
 }
