@@ -1,5 +1,7 @@
 # grade-openspec
 
+[![skills.sh](https://skills.sh/b/goern/grade-openspec)](https://codeberg.org/goern/grade-openspec)
+
 A Claude Code skill that grades a completed OpenSpec change using the **Spec Quality Index (SQI)** — a 0–100 score measuring how cheaply the spec implemented, not whether the feature or code is good.
 
 ## What it measures
@@ -23,6 +25,8 @@ Full methodology: `.claude/skills/grade-spec/references/spec-quality-index.md`
 npx skills add goern/grade-openspec
 ```
 
+The short form resolves via the GitHub mirror (where [skills.sh](https://skills.sh) indexes installs). The authoritative source lives on Codeberg — see [Repository](#repository).
+
 ## Usage
 
 After applying or archiving an OpenSpec change:
@@ -42,7 +46,10 @@ Two durable artifacts per run:
 
 ## Repository
 
-Authoritative home: https://codeberg.org/goern/grade-openspec
+- **Authoritative:** https://codeberg.org/goern/grade-openspec (Codeberg)
+- **Mirror:** https://github.com/goern/grade-openspec (for `npx skills` / skills.sh discovery)
+
+Open issues and PRs on Codeberg. The GitHub mirror exists so the skill is installable and indexable through the skills ecosystem.
 
 ## License
 
