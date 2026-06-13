@@ -47,7 +47,7 @@ an absent run log as a perfect Implementability score.
 ### 2. Count requirements
 
 ```bash
-python3 .claude/skills/grade-spec/scripts/sqi.py count-reqs openspec/changes/<name>/specs
+python3 skills/grade-spec/scripts/sqi.py count-reqs openspec/changes/<name>/specs
 ```
 
 Counts `### Requirement:` headers across `specs/**.md`. `R` normalizes the score
@@ -58,7 +58,7 @@ command at the right directory; cross-check the count by eye.
 ### 3. Mine the journal for Implementability signals
 
 ```bash
-python3 .claude/skills/grade-spec/scripts/sqi.py scan-journal openspec/changes/<name>/journal.jsonl
+python3 skills/grade-spec/scripts/sqi.py scan-journal openspec/changes/<name>/journal.jsonl
 ```
 
 This surfaces **candidates** — you still classify them:
@@ -112,7 +112,7 @@ Write a JSON file with `requirements`, the classified `divergences`, optional
 no journal). Then:
 
 ```bash
-python3 .claude/skills/grade-spec/scripts/sqi.py score /path/to/divergences.json
+python3 skills/grade-spec/scripts/sqi.py score /path/to/divergences.json
 ```
 
 The script applies §5 exactly: `score = 100 × (1 − min(1, penalty / (k·R)))` with

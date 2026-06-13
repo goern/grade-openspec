@@ -11,7 +11,7 @@ that grades a completed OpenSpec change with the Spec Quality Index (SQI). This 
 ## Layout
 
 ```text
-.claude/skills/grade-spec/
+skills/grade-spec/
   SKILL.md                          # entry point — YAML frontmatter + instructions
   references/spec-quality-index.md  # full SQI methodology
   references/sqi-report.md          # report template
@@ -25,7 +25,7 @@ scripts/validate-skill.sh           # local + CI validation gate
 
 ## Conventions
 
-- The skill lives at `.claude/skills/grade-spec/`. `plugin.json`'s `skills` field
+- The skill lives at `skills/grade-spec/`. `plugin.json`'s `skills` field
   must point there. Keep `plugin.json`, `marketplace.json`, and `SKILL.md`
   descriptions consistent — they describe the *same* skill (OpenSpec grading, SQI).
 - `SKILL.md` requires YAML frontmatter with `name` and `description`.
@@ -42,11 +42,13 @@ This is what CI runs. Wire it as a pre-commit hook if you like.
 ## Repository homes
 
 - **Authoritative:** <https://codeberg.org/goern/grade-openspec> — push and open issues here.
-- **Mirror:** <https://github.com/goern/grade-openspec> — exists for `npx skills` /
-  skills.sh discovery. Do not develop against the mirror.
+- **Mirror:** <https://github.com/goern/grade-openspec> — a read-only push mirror.
+  Codeberg pushes commits to it automatically; it exists only for `npx skills` /
+  skills.sh discovery. Never push to or develop against the mirror — changes there
+  would be overwritten by the next Codeberg sync.
 
 ## Gotcha
 
 Do **not** run `npx skills add`/`remove` against this working tree — it overwrites
-`.claude/skills/grade-spec/` with symlinks into `.agents/` and a `remove` deletes
+`skills/grade-spec/` with symlinks into `.agents/` and a `remove` deletes
 the source. Test installs in a throwaway directory.

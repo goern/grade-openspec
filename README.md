@@ -17,7 +17,7 @@ Every place implementation deviated from, resolved, or corrected the spec is a *
 
 Grade bands: **A** ≥90 · **B** ≥80 · **C** ≥70 · **D** ≥60 · **F** <60
 
-Full methodology: `.claude/skills/grade-spec/references/spec-quality-index.md`
+Full methodology: `skills/grade-spec/references/spec-quality-index.md`
 
 ## Install
 

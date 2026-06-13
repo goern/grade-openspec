@@ -6,7 +6,7 @@ set -euo pipefail
 root="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$root"
 
-skill=".claude/skills/grade-spec"
+skill="skills/grade-spec"
 skill_md="$skill/SKILL.md"
 sqi_py="$skill/scripts/sqi.py"
 
@@ -35,8 +35,8 @@ if command -v python3 >/dev/null 2>&1; then
   python3 - <<'PY' || fail=1
 import json, sys
 p = json.load(open(".claude-plugin/plugin.json"))
-if p.get("skills") != ".claude/skills/grade-spec":
-    print(f"FAIL: plugin.json skills != .claude/skills/grade-spec (got {p.get('skills')!r})", file=sys.stderr)
+if p.get("skills") != "skills/grade-spec":
+    print(f"FAIL: plugin.json skills != skills/grade-spec (got {p.get('skills')!r})", file=sys.stderr)
     sys.exit(1)
 json.load(open(".claude-plugin/marketplace.json"))
 print("ok:   plugin.json + marketplace.json valid, skills path correct")
