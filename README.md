@@ -40,6 +40,10 @@ Two durable artifacts per run:
 - **`<change-dir>/sqi.md`** — human-readable report with divergence table and write-back recommendations
 - **`./sqi.jsonl`** — machine-comparable ledger (one JSON line per grading run)
 
+## Repository
+
+Authoritative home: https://codeberg.org/goern/grade-openspec
+
 ## License
 
 GPL-3.0-or-later
