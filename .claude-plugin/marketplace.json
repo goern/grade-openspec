@@ -1,0 +1,15 @@
+{
+    "name": "goern",
+    "description": "Claude Code skills by goern",
+    "owner": {
+        "name": "goern"
+    },
+    "plugins": [
+        {
+            "name": "grade-openspec",
+            "source": "./",
+            "description": "Grade a completed OpenSpec change with the Spec Quality Index (SQI) — a 0–100 score measuring how cheaply the spec implemented.",
+            "version": "0.1.0"
+        }
+    ]
+}

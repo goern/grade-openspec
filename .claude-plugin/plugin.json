@@ -1,0 +1,18 @@
+{
+    "name": "grade-openspec",
+    "description": "Grade and validate OpenAPI specifications against quality standards",
+    "version": "0.1.0",
+    "author": {
+        "name": "goern"
+    },
+    "homepage": "https://codeberg.org/goern/grade-openspec",
+    "repository": "https://codeberg.org/goern/grade-openspec",
+    "license": "GPL-3.0-or-later",
+    "keywords": [
+        "openspec",
+        "grading",
+        "validation",
+        "agent-quality"
+    ],
+    "skills": "./"
+}
