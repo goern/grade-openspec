@@ -1,6 +1,7 @@
 # grade-openspec
 
 [![skills.sh](https://skills.sh/b/goern/grade-openspec)](https://codeberg.org/goern/grade-openspec)
+[![CI](https://codeberg.org/goern/grade-openspec/actions/workflows/ci.yml/badge.svg)](https://codeberg.org/goern/grade-openspec/actions)
 
 A Claude Code skill that grades a completed OpenSpec change using the **Spec Quality Index (SQI)** — a 0–100 score measuring how cheaply the spec implemented, not whether the feature or code is good.
 
