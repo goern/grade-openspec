@@ -1,6 +1,6 @@
 {
     "name": "grade-openspec",
-    "description": "Grade and validate OpenAPI specifications against quality standards",
+    "description": "Grade a completed OpenSpec change with the Spec Quality Index (SQI) — a 0–100 score measuring how cheaply the spec implemented.",
     "version": "0.1.0",
     "author": {
         "name": "goern"
